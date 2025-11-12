@@ -1,0 +1,16 @@
+# Node modules
+node_modules/
+
+# Environment files
+.env
+
+# IDEs and editors
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Build directories
+dist/
+build/
